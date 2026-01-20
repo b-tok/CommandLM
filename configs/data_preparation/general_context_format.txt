@@ -1,0 +1,20 @@
+Scene Description:
+- Briefly describe the current situation of the ego vehicle, including recent maneuvers and direction of movement.  
+
+Perception:  
+- Identify key elements in the environment, including moving and stationary objects.  
+- List specific vehicles in front, behind, or around the ego vehicle.  
+- Mention traffic signs, road barriers, pedestrians, or any other relevant elements.  
+- Specify any occlusions or visibility constraints.  
+
+Prediction:  
+- Describe the expected behavior of surrounding vehicles and objects.  
+- Identify key vehicles or obstacles that may influence the ego vehicle’s path.  
+- Note any potential hazards based on object movement and interactions.  
+- Outline the priority order in which the ego vehicle should assess these elements.  
+
+Planning  
+Key Considerations: Identify the most relevant vehicles or objects influencing the ego vehicle’s decisions.  
+- Potential Hazards: Describe possible risks if the ego vehicle performs unsafe actions.  
+- Safe Actions: List recommended maneuvers that ensure safety and efficiency.  
+- Dangerous Actions: Specify actions that should be avoided to prevent collisions or unsafe driving behavior.

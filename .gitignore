@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+*.whl
+
+# Build artifacts
+build/
+dist/
+src/build/
+*.o
+
+# Virtual environments
+venv/
+.venv/
+env/
+.Python
+
+# IDE/Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Testing
+.pytest_cache/
+.coverage
+.mypy_cache/
+htmlcov/
+
+# Project-specific
+baseline-blip2/
+
+# ML artifacts (uncomment if needed)
+# wandb/
+# .cache/
+# *.pth
+# *.pt
