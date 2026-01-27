@@ -38,5 +38,5 @@ mount nuscenes dataset to data/nuscenes
 
 ### Weights and Dataset
 
-dataset and model on will be published shortly
+dataset and model will be published shortly
 
