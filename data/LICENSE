@@ -1,0 +1,47 @@
+CommandLM-nuScenes Dataset — License
+=====================================
+
+Copyright (c) 2025 Boris Tokic
+
+The CommandLM-nuScenes dataset (the behavior-focused question-answer
+annotations and any derived data files in this directory) is licensed under the
+
+    Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+    License (CC BY-NC-SA 4.0)
+
+  Full legal code:        https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+  Human-readable summary: https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+You are free to:
+  - Share — copy and redistribute the material in any medium or format
+  - Adapt — remix, transform, and build upon the material
+
+Under the following terms:
+  - Attribution (BY)  — You must give appropriate credit, provide a link to the
+                        license, and indicate if changes were made.
+  - NonCommercial (NC)— You may not use the material for commercial purposes.
+  - ShareAlike (SA)   — If you remix, transform, or build upon the material, you
+                        must distribute your contributions under the same
+                        license as the original.
+
+Provenance and inherited terms
+------------------------------
+This dataset is derived from:
+  - nuScenes (© Motional) — CC BY-NC-SA 4.0
+      https://www.nuscenes.org/terms-of-use
+  - DriveLM (OpenDriveLab); language annotations under CC BY-NC-SA 4.0
+      https://github.com/OpenDriveLab/DriveLM
+
+These upstream non-commercial, share-alike terms are inherited and must be
+preserved by any redistribution. For commercial use of nuScenes-derived data,
+contact Motional (nuScenes@motional.com).
+
+Scope
+-----
+This license applies ONLY to the dataset/annotations in this directory. The
+accompanying source code is licensed separately under the MIT License (see the
+LICENSE file in the repository root).
+
+Note: the full CC BY-NC-SA 4.0 legal text is available at the legal-code URL
+above; you may paste it below this notice if you prefer a fully self-contained
+license file.
